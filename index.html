@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MeuBlog</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">MeuBlog</div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#posts">Posts</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <button id="temaBtn">🌙</button>
+    </header>
+
+
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+            <h1>Bem-vindo ao MeuBlog</h1>
+
+            <p>
+                Tecnologia, programação, viagens, estudos
+                e muito mais em um só lugar.
+            </p>
+
+            <a href="#posts" class="btn">Ver posts</a>
+        </div>
+
+    </section>
+
+
+    <!-- POSTS -->
+    <main id="posts">
+
+        <section class="container">
+
+            <div class="titulo">
+                <h2>Posts Recentes</h2>
+                <p>Confira nossos conteúdos mais recentes.</p>
+            </div>
+
+            <!-- BUSCA -->
+            <div class="busca">
+                <input
+                    type="text"
+                    id="campoBusca"
+                    placeholder="🔎 Pesquisar posts..."
+                >
+            </div>
+
+
+            <div class="posts">
+
+                <!-- POST 1 -->
+                <article class="post">
+
+                    <img
+                        src="https://picsum.photos/600/400?random=1"
+                        alt="Tecnologia"
+                    >
+
+                    <div class="post-content">
+
+                        <span>TECNOLOGIA</span>
+
+                        <h3>O futuro da tecnologia</h3>
+
+                        <p>
+                            Descubra algumas das principais tendências
+                            tecnológicas que estão mudando o mundo.
+                        </p>
+
+                        <button class="lerMais">
+                            Leia mais
+                        </button>
+
+                    </div>
+                </article>
+
+
+                <!-- POST 2 -->
+                <article class="post">
+
+                    <img
+                        src="https://picsum.photos/600/400?random=2"
+                        alt="Programação"
+                    >
+
+                    <div class="post-content">
+
+                        <span>PROGRAMAÇÃO</span>
+
+                        <h3>Como começar a programar</h3>
+
+                        <p>
+                            Veja dicas importantes para quem está
+                            começando no mundo da programação.
+                        </p>
+
+                        <button class="lerMais">
+                            Leia mais
+                        </button>
+
+                    </div>
+                </article>
+
+
+                <!-- POST 3 -->
+                <article class="post">
+
+                    <img
+                        src="https://picsum.photos/600/400?random=3"
+                        alt="Viagens"
+                    >
+
+                    <div class="post-content">
+
+                        <span>VIAGENS</span>
+
+                        <h3>5 lugares para conhecer</h3>
+
+                        <p>
+                            Conheça destinos incríveis para colocar
+                            na sua lista de próximas viagens.
+                        </p>
+
+                        <button class="lerMais">
+                            Leia mais
+                        </button>
+
+                    </div>
+                </article>
+
+
+                <!-- POST 4 -->
+                <article class="post">
+
+                    <img
+                        src="https://picsum.photos/600/400?random=4"
+                        alt="Design"
+                    >
+
+                    <div class="post-content">
+
+                        <span>DESIGN</span>
+
+                        <h3>Como criar um bom design</h3>
+
+                        <p>
+                            Aprenda técnicas simples para deixar seus
+                            projetos mais bonitos e profissionais.
+                        </p>
+
+                        <button class="lerMais">
+                            Leia mais
+                        </button>
+
+                    </div>
+                </article>
+
+
+                <!-- POST 5 -->
+                <article class="post">
+
+                    <img
+                        src="https://picsum.photos/600/400?random=5"
+                        alt="Estudos"
+                    >
+
+                    <div class="post-content">
+
+                        <span>ESTUDOS</span>
+
+                        <h3>Dicas para estudar melhor</h3>
+
+                        <p>
+                            Estratégias que podem ajudar você a melhorar
+                            sua concentração e produtividade.
+                        </p>
+
+                        <button class="lerMais">
+                            Leia mais
+                        </button>
+
+                    </div>
+                </article>
+
+
+                <!-- POST 6 -->
+                <article class="post">
+
+                    <img
+                        src="https://picsum.photos/600/400?random=6"
+                        alt="Internet"
+                    >
+
+                    <div class="post-content">
+
+                        <span>INTERNET</span>
+
+                        <h3>Como funciona a internet?</h3>
+
+                        <p>
+                            Entenda de forma simples como os sites
+                            funcionam na internet.
+                        </p>
+
+                        <button class="lerMais">
+                            Leia mais
+                        </button>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SOBRE -->
+    <section class="sobre" id="sobre">
+
+        <div class="container">
+
+            <h2>Sobre o MeuBlog</h2>
+
+            <p>
+                Este blog foi criado para compartilhar conhecimento,
+                experiências e conteúdos interessantes sobre tecnologia,
+                programação, viagens e muito mais.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
+
+        <div class="container">
+
+            <h2>Entre em contato</h2>
+
+            <form id="formContato">
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Seu nome"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Seu e-mail"
+                    required
+                >
+
+                <textarea
+                    id="mensagem"
+                    placeholder="Digite sua mensagem"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Enviar mensagem
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            © 2026 MeuBlog - Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

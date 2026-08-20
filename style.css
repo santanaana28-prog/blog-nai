@@ -1,0 +1,445 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* CONFIGURAÇÕES GERAIS */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+    transition: 0.3s;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* HEADER */
+header {
+    background: #111827;
+    color: white;
+
+    padding: 18px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+
+/* BOTÃO TEMA */
+#temaBtn {
+    border: none;
+    background: #374151;
+    color: white;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+    font-size: 18px;
+}
+
+
+/* HERO */
+.hero {
+    min-height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(37, 99, 235, 0.8),
+            rgba(124, 58, 237, 0.8)
+        ),
+        url("https://picsum.photos/1600/900?random=20");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+
+/* BOTÃO */
+.btn {
+    display: inline-block;
+
+    background: #2563eb;
+    color: white;
+
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 7px;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+
+/* POSTS */
+main {
+    padding: 70px 0;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titulo h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.titulo p {
+    color: #666;
+}
+
+
+/* BUSCA */
+.busca {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+.busca input {
+    width: 100%;
+    max-width: 600px;
+
+    padding: 15px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.busca input:focus {
+    border-color: #2563eb;
+}
+
+
+/* GRID */
+.posts {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* CARD */
+.post {
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.post:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.post img {
+    width: 100%;
+    height: 210px;
+
+    object-fit: cover;
+}
+
+.post-content {
+    padding: 22px;
+}
+
+.post-content span {
+    color: #2563eb;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.post-content h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.post-content p {
+    color: #666;
+
+    line-height: 1.6;
+
+    margin-bottom: 18px;
+}
+
+.lerMais {
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 18px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.lerMais:hover {
+    background: #1d4ed8;
+}
+
+
+/* SOBRE */
+.sobre {
+    background: white;
+
+    padding: 70px 0;
+
+    text-align: center;
+}
+
+.sobre h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    max-width: 750px;
+
+    margin: auto;
+
+    color: #666;
+
+    line-height: 1.8;
+
+    font-size: 17px;
+}
+
+
+/* CONTATO */
+.contato {
+    padding: 70px 0;
+
+    text-align: center;
+}
+
+.contato h2 {
+    font-size: 35px;
+
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 650px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+
+    padding: 15px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 7px;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+form textarea {
+    height: 150px;
+
+    resize: vertical;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #2563eb;
+}
+
+
+/* FOOTER */
+footer {
+    background: #111827;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+}
+
+
+/* MODO ESCURO */
+body.dark {
+    background: #0f172a;
+
+    color: white;
+}
+
+body.dark .post,
+body.dark .sobre {
+    background: #1e293b;
+}
+
+body.dark .post-content p,
+body.dark .titulo p,
+body.dark .sobre p {
+    color: #cbd5e1;
+}
+
+body.dark .busca input,
+body.dark form input,
+body.dark form textarea {
+    background: #1e293b;
+    color: white;
+    border-color: #475569;
+}
+
+
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+
+    .posts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .posts {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .container {
+        width: 90%;
+    }
+}
